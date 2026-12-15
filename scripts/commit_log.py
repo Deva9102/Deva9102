@@ -41,14 +41,14 @@ def stats(days):
 
 
 THEMES = {
-    # navy + mint to match the GitSkins cards, orange squares, purple snake
-    "dark": dict(bg1="#1f3d55", bg2="#0f1d2b", bg3="#09131c", line="#22384f", label="#9be8c4",
+    # navy + mint to match the GitSkins cards, green squares, purple snake
+    "dark": dict(h1="#182d42", h2="#0f1d2b", h3="#0b1622", bg1="#1f3d55", bg2="#0f1d2b", bg3="#09131c", line="#22384f", label="#9be8c4",
                  accent="#ffa53d", title="#f2f5f9", sub="#8fa3b8",
-                 cells=["#15273a", "#5c3a1c", "#a8561a", "#f07f1e", "#ffb45c"],
+                 cells=["#15273a", "#1d4b55", "#2b7a74", "#4fb89a", "#9be8c4"],
                  snake="#a77bff", head="#e2d2ff", glow="#a77bff"),
-    "light": dict(bg1="#e6f0f8", bg2="#f5f8fb", bg3="#ffffff", line="#d6e1ec", label="#0f8a62",
+    "light": dict(h1="#eef4fa", h2="#f6f9fc", h3="#ffffff", bg1="#e6f0f8", bg2="#f5f8fb", bg3="#ffffff", line="#d6e1ec", label="#0f8a62",
                   accent="#e8730c", title="#13202d", sub="#5b6b7c",
-                  cells=["#e8eef4", "#ffdcb5", "#ffb366", "#f08a24", "#c25e00"],
+                  cells=["#e8eef4", "#c6e9de", "#8fd3bd", "#3fae8c", "#13775c"],
                   snake="#7c4dff", head="#b89cff", glow="#7c4dff"),
 }
 SERIF = "Georgia,'Times New Roman',serif"
@@ -71,11 +71,11 @@ def render(days, t):
     bd = dt.date.fromisoformat(busiest[0]).strftime("%b %-d")
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Commit log: {total} contributions">',
-         f'<defs><radialGradient id="bg" cx="0.15" cy="0" r="1.3"><stop offset="0" stop-color="{c["bg1"]}"/>'
-         f'<stop offset="0.55" stop-color="{c["bg2"]}"/><stop offset="1" stop-color="{c["bg3"]}"/></radialGradient>'
+         f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{c["h1"]}"/>'
+         f'<stop offset="0.55" stop-color="{c["h2"]}"/><stop offset="1" stop-color="{c["h3"]}"/></linearGradient>'
          f'<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/>'
          f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
-         f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)" stroke="{c["line"]}"/>',
+         f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)"/>',
          f'<text x="44" y="58" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="3" fill="{c["label"]}">COMMIT LOG · REAL GITHUB ACTIVITY</text>',
          f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["accent"]}">one square at a time.</tspan></text>',
          f'<line x1="44" y1="128" x2="{W-44}" y2="128" stroke="{c["line"]}"/>']
@@ -126,10 +126,11 @@ def render(days, t):
     leg = bfs(route[-1], route[0])  # head back to the start so the loop is seamless
     if leg:
         route += leg[:-1]
+    route.append(route[0])          # close the loop so it never jumps
     pts = [(gx + x * P + S / 2, gy + y * P + S / 2) for x, y in route]
     path = "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in pts)
     step = 0.09                       # seconds per cell
-    dur = len(pts) * step
+    dur = (len(pts) - 1) * step
     seg = 11
     for k in range(seg - 1, -1, -1):
         size = 15 if k == 0 else 14 - k * 0.45
@@ -137,7 +138,7 @@ def render(days, t):
         op = 1 - k * 0.045
         o.append(f'<rect x="{-size/2:.1f}" y="{-size/2:.1f}" width="{size:.1f}" height="{size:.1f}" rx="{size/2.4:.1f}" '
                  f'fill="{fill}" opacity="{op:.2f}" filter="url(#glow)">'
-                 f'<animateMotion dur="{dur:.2f}s" repeatCount="indefinite" begin="-{(seg-k)*step*0.62+5:.2f}s" path="{path}"/></rect>')
+                 f'<animateMotion dur="{dur:.2f}s" repeatCount="indefinite" calcMode="linear" begin="-{(seg-k)*step*0.62+5:.2f}s" path="{path}"/></rect>')
     o.append(f'<text x="44" y="{H-30}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="{c["sub"]}">'
              f'LAST 12 MONTHS · REDRAWN DAILY · {dt.date.today():%b %-d, %Y}</text>')
     o.append('</svg>')
