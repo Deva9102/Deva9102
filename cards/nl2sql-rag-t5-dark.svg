@@ -5,8 +5,8 @@
 <text x="34" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" fill="#f2f5f9">NL2SQL-RAG-T5</text>
 <text x="34" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#c3cfdb">Retrieval-augmented T5 translating natural language</text>
 <text x="34" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#c3cfdb">to SQL on the Spider benchmark.</text>
-<rect x="32" y="166" width="215" height="28" rx="14" fill="#163a3a"/>
-<text x="45" y="185" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" fill="#9be8c4">↗ 54.96% execution accuracy</text>
+<rect x="32" y="166" width="248" height="28" rx="14" fill="#163a3a"/>
+<text x="45" y="185" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" fill="#9be8c4">↗ 54.96% execution accuracy</text>
 <rect x="415" y="169" width="53" height="22" rx="6" fill="#1b2f44"/><text x="441.5" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9b7c6">FAISS</text>
 <rect x="377" y="169" width="32" height="22" rx="6" fill="#1b2f44"/><text x="393.0" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9b7c6">T5</text>
 <rect x="304" y="169" width="67" height="22" rx="6" fill="#1b2f44"/><text x="337.5" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#a9b7c6">PyTorch</text>
