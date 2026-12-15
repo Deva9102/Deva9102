@@ -17,12 +17,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg" width="100%" alt="Tech stack: Python, SQL, LangGraph, LangChain, MCP, RAG, PyTorch, scikit-learn, Databricks, dbt, BigQuery" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=deva9102&mode=light&v=2026-12-15" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=deva9102&mode=dark&v=2026-12-15" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg" width="100%" alt="Commit log: a year of GitHub contributions with a pink snake moving through them" />
 </picture>
 
 <a href="https://github.com/deva9102">GitHub</a> · <a href="https://www.linkedin.com/in/devadarshinipazhthen">LinkedIn</a> · <a href="https://devadarshinipazhanivelthenmozhi.netlify.app">Portfolio</a> · <a href="mailto:pazhanivelthenmozh.d@northeastern.edu">Email</a>
