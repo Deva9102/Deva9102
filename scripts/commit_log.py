@@ -91,11 +91,39 @@ def render(days, t):
     for (x, y), (d, n, l) in grid.items():
         o.append(f'<rect x="{gx+x*P:.1f}" y="{gy+y*P}" width="{S}" height="{S}" rx="4" fill="{c["cells"][l]}"><title>{d}: {n}</title></rect>')
 
-    # snake route: up and down every column (boustrophedon), through cell centres
-    pts = []
-    for x in range(cols):
-        rows = range(7) if x % 2 == 0 else range(6, -1, -1)
-        pts += [(gx + x * P + S / 2, gy + y * P + S / 2) for y in rows]
+    # snake route: sweep the columns, but only through EMPTY squares,
+    # steering around every square that has contributions
+    from collections import deque
+    free = {k for k, v in grid.items() if v[2] == 0}
+    order = [(x, y) for x in range(cols) for y in (range(7) if x % 2 == 0 else range(6, -1, -1)) if (x, y) in free]
+
+    def bfs(a, b):
+        prev = {a: None}; q = deque([a])
+        while q:
+            cur = q.popleft()
+            if cur == b:
+                out = []
+                while cur != a:
+                    out.append(cur); cur = prev[cur]
+                return out[::-1]
+            for dx, dy in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+                n = (cur[0] + dx, cur[1] + dy)
+                if n in free and n not in prev:
+                    prev[n] = cur; q.append(n)
+        return None
+
+    route = [order[0]]; seen = {order[0]}
+    for tgt in order[1:]:
+        if tgt in seen:
+            continue
+        leg = bfs(route[-1], tgt)
+        if leg is None:            # walled in by filled squares: skip it
+            continue
+        route += leg; seen.update(leg)
+    leg = bfs(route[-1], route[0])  # head back to the start so the loop is seamless
+    if leg:
+        route += leg[:-1]
+    pts = [(gx + x * P + S / 2, gy + y * P + S / 2) for x, y in route]
     path = "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in pts)
     step = 0.09                       # seconds per cell
     dur = len(pts) * step
