@@ -16,13 +16,13 @@
 <a href="https://github.com/Deva9102/Fetal-Health-Prediction-and-Clustering"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-light.svg" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-dark.svg" width="49%" alt="Fetal-Health-Prediction: Fetal health risk prediction and clinically interpretable patient clustering." /></picture></a> <a href="https://github.com/aatmaj28/Soccer-Highlight-Generation"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-light.svg" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-dark.svg" width="49%" alt="Soccer-Highlight-Generation: Deep learning system that finds and ranks key moments to build personalized highlight reels." /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=5" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=5" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=6" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=6" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=5" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=5" width="100%" alt="Commit log: a year of GitHub contributions with a pink snake moving through them" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=6" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=6" width="100%" alt="Commit log: a year of GitHub contributions with a pink snake moving through them" />
 </picture>
 
 <a href="https://github.com/deva9102">GitHub</a> · <a href="https://www.linkedin.com/in/devadarshinipazhthen">LinkedIn</a> · <a href="https://devadarshinipazhanivelthenmozhi.netlify.app">Portfolio</a> · <a href="mailto:pazhanivelthenmozh.d@northeastern.edu">Email</a>
