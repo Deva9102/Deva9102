@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="224" viewBox="0 0 500 224" role="img" aria-label="candidate_recommendation_engine">
+<defs><radialGradient id="g" cx="0.22" cy="0.1" r="1.1"><stop offset="0" stop-color="#e6f0f8"/><stop offset="0.55" stop-color="#f5f8fb"/><stop offset="1" stop-color="#ffffff"/></radialGradient></defs>
+<rect width="500" height="224" rx="26" fill="url(#g)"/>
+<text x="34" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#0f8a62">TOY 06</text>
+<text x="34" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" fill="#13202d">candidate_recommendation_engine</text>
+<text x="34" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#4b5b6b">Resume–JD ranking with transformer embeddings and a</text>
+<text x="34" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#4b5b6b">local 4-bit LLM explaining every match.</text>
+<rect x="32" y="166" width="185" height="28" rx="14" fill="#d9f3e8"/>
+<text x="45" y="185" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" fill="#0b7a57">↗ ~1.1s per explanation</text>
+<rect x="429" y="169" width="39" height="22" rx="6" fill="#e4ebf3"/><text x="448.5" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#3f5064">NLP</text>
+<rect x="342" y="169" width="81" height="22" rx="6" fill="#e4ebf3"/><text x="382.5" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#3f5064">Streamlit</text>
+<rect x="269" y="169" width="67" height="22" rx="6" fill="#e4ebf3"/><text x="302.5" y="184" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#3f5064">Qwen2.5</text>
+</svg>
