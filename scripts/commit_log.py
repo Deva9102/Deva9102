@@ -41,12 +41,15 @@ def stats(days):
 
 
 THEMES = {
-    "dark": dict(bg1="#2a1230", bg2="#160b1f", bg3="#0c0712", line="#3a2142", label="#ff5fa8",
-                 title="#fbeaf3", sub="#b79bb8", cells=["#221829", "#3b2d5c", "#5a43a0", "#8466d8", "#b8a2ff"],
-                 snake="#ff4fa3", head="#ff9ccb", glow="#ff4fa3"),
-    "light": dict(bg1="#fff0f7", bg2="#fbf3fa", bg3="#ffffff", line="#ecd3e3", label="#d6246e",
-                  title="#2a1230", sub="#7a5f78", cells=["#efe6f2", "#d9ccf2", "#b3a0e8", "#8a6fd6", "#5b3fb0"],
-                  snake="#e0287d", head="#ff6fae", glow="#e0287d"),
+    # navy + mint to match the GitSkins cards, orange squares, purple snake
+    "dark": dict(bg1="#1f3d55", bg2="#0f1d2b", bg3="#09131c", line="#22384f", label="#9be8c4",
+                 accent="#ffa53d", title="#f2f5f9", sub="#8fa3b8",
+                 cells=["#15273a", "#5c3a1c", "#a8561a", "#f07f1e", "#ffb45c"],
+                 snake="#a77bff", head="#e2d2ff", glow="#a77bff"),
+    "light": dict(bg1="#e6f0f8", bg2="#f5f8fb", bg3="#ffffff", line="#d6e1ec", label="#0f8a62",
+                  accent="#e8730c", title="#13202d", sub="#5b6b7c",
+                  cells=["#e8eef4", "#ffdcb5", "#ffb366", "#f08a24", "#c25e00"],
+                  snake="#7c4dff", head="#b89cff", glow="#7c4dff"),
 }
 SERIF = "Georgia,'Times New Roman',serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
@@ -74,7 +77,7 @@ def render(days, t):
          f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
          f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)" stroke="{c["line"]}"/>',
          f'<text x="44" y="58" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="3" fill="{c["label"]}">COMMIT LOG · REAL GITHUB ACTIVITY</text>',
-         f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["label"]}">one square at a time.</tspan></text>',
+         f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["accent"]}">one square at a time.</tspan></text>',
          f'<line x1="44" y1="128" x2="{W-44}" y2="128" stroke="{c["line"]}"/>']
     sx = 44
     for big, small in [(f"{total:,}", "CONTRIBUTIONS"), (str(active), "ACTIVE DAYS"),
