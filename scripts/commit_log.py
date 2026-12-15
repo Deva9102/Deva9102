@@ -41,14 +41,14 @@ def stats(days):
 
 
 THEMES = {
-    # navy + mint to match the GitSkins cards, green squares, purple snake
+    # navy + mint to match the GitSkins cards, red squares, purple snake
     "dark": dict(h1="#182d42", h2="#0f1d2b", h3="#0b1622", bg1="#1f3d55", bg2="#0f1d2b", bg3="#09131c", line="#22384f", label="#9be8c4",
                  accent="#ffa53d", title="#f2f5f9", sub="#8fa3b8",
-                 cells=["#15273a", "#1d4b55", "#2b7a74", "#4fb89a", "#9be8c4"],
+                 cells=["#15273a", "#4a1f2b", "#8c2a36", "#d9434d", "#ff7b7b"],
                  snake="#a77bff", head="#e2d2ff", glow="#a77bff"),
     "light": dict(h1="#eef4fa", h2="#f6f9fc", h3="#ffffff", bg1="#e6f0f8", bg2="#f5f8fb", bg3="#ffffff", line="#d6e1ec", label="#0f8a62",
                   accent="#e8730c", title="#13202d", sub="#5b6b7c",
-                  cells=["#e8eef4", "#c6e9de", "#8fd3bd", "#3fae8c", "#13775c"],
+                  cells=["#e8eef4", "#ffd3d3", "#ff9a9a", "#e8484f", "#a51d26"],
                   snake="#7c4dff", head="#b89cff", glow="#7c4dff"),
 }
 SERIF = "Georgia,'Times New Roman',serif"
