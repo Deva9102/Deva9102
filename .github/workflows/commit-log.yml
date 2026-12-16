@@ -2,7 +2,7 @@ name: Commit log snake
 
 on:
   schedule:
-    - cron: "17 */2 * * *"   # every 2 hours, so new commits show up the same day
+    - cron: "17 */12 * * *"  # every 12 hours
   workflow_dispatch:          # lets you run it by hand from the Actions tab
   push:
     paths:
