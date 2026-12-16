@@ -238,7 +238,7 @@ def render(days, t):
     seen = set()
     for (x, y), (d, n, l) in sorted(grid.items()):
         m = d[:7]
-        if y == 0 and m not in seen and x < cols - 2:
+        if y == 0 and m not in seen and x <= cols - 2:
             seen.add(m)
             o.append(f'<text x="{gx+x*P:.1f}" y="{gy-10}" font-family="{MONO}" font-size="10" fill="{c["sub"]}">{dt.date.fromisoformat(d):%b}</text>')
     for (x, y), (d, n, l) in grid.items():
