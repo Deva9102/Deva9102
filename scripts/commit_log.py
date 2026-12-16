@@ -99,6 +99,111 @@ def pet(c, cx, cy, s=0.75, mode="watch"):
     return o
 
 
+# ---------------- original pixel pets ----------------
+PIX = {
+ "hamster": ["..kk........kk..",
+             ".kppk......kppk.",
+             ".kpokkkkkkkkopk.",
+             ".koooooooooooook",
+             "kooooooooooooook",
+             "kooewooooooewook",
+             "kooeeooooooeeook",
+             "kpoolllnnllloopk",
+             "koolllllllllllok",
+             "koolllllllllllok",
+             ".kollllllllllok.",
+             "..kooollllooook.",
+             "...kkkkkkkkkk...",
+             "..kok......kok.."],
+ "rabbit":  ["..kk......kk..",
+             ".kwpk....kpwk.",
+             ".kwpk....kpwk.",
+             ".kwpk....kpwk.",
+             ".kwpk....kpwk.",
+             ".kwwkkkkkkwwk.",
+             "kwwwwwwwwwwwwk",
+             "kwwewwwwwwewwk",
+             "kwweewwwwweewk",
+             "kppwwwnnwwwppk",
+             "kwwwwwkkwwwwwk",
+             "kwwwwwwwwwwwwk",
+             ".kwwwwwwwwwwk.",
+             ".kwwwwwwwwwwk.",
+             "..kkkkkkkkkk..",
+             "..kwk....kwk.."],
+ "capy":    [".....kk.kk..........",
+             "....kbbkbbkkkkkk....",
+             "..kkbbbbbbbbbbbbkk..",
+             ".kbbbbbbbbbbbbbbbbk.",
+             "kbbebbbbbbbbbbbbbbbk",
+             "kbbbbbbbbbbbbbbbbbbk",
+             "kdbbbbbbbbbbbbbbbbbk",
+             "kddbbbbbbbbbbbbbbbbk",
+             ".kbbbbbbbbbbbbbbbbk.",
+             "..kkbbbbbbbbbbbbbk..",
+             "...kbk.kbk..kbk.kbk.",
+             "...kk..kk...kk..kk.."],
+ "ghost":   ["....kkkkkk....",
+             "..kkwwwwwwkk..",
+             ".kwwwwwwwwwwk.",
+             "kwwwwwwwwwwwwk",
+             "kwwkkwwwwkkwwk",
+             "kwwkewwwwkewwk",
+             "kwppwwwwwwppwk",
+             "kwwwwwkkwwwwwk",
+             "kwwwwwwwwwwwwk",
+             "kwwwwwwwwwwwwk",
+             "kwwwwwwwwwwwwk",
+             "kwwkwwkkwwkwwk",
+             "kwk.kk..kk.kwk",
+             "kk..........kk"],
+}
+PAL = {"hamster": dict(k="#2a1d17", o="#e8a15a", l="#f8dcb4", p="#ff9fb0", e="#1b1b2a", w="#ffffff", n="#d9667a"),
+       "rabbit":  dict(k="#2b2b3a", w="#f4f1ff", p="#ffb3c7", e="#1b1b2a", n="#e8708a"),
+       "capy":    dict(k="#3a2416", b="#b9824f", d="#7a5034", e="#1b1b2a"),
+       "ghost":   dict(k="#3b3f63", w="#eef0ff", p="#ffb3c7", e="#ffffff")}
+
+
+def sprite(name, x, y, px=4, grid=None, pal=None):
+    """Pixel sprite as merged <rect> runs (crisp edges)."""
+    grid = grid or PIX[name]; pal = pal or PAL[name]
+    o = ['<g shape-rendering="crispEdges">']
+    for r, row in enumerate(grid):
+        c = 0
+        while c < len(row):
+            ch = row[c]
+            if ch == ".":
+                c += 1; continue
+            run = 1
+            while c + run < len(row) and row[c + run] == ch:
+                run += 1
+            o.append(f'<rect x="{x + c*px}" y="{y + r*px}" width="{run*px}" height="{px}" fill="{pal[ch]}"/>')
+            c += run
+    o.append('</g>')
+    return o
+
+
+def bob(inner, dy=3, dur=1.8):
+    E = 'calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"'
+    return [f'<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-{dy};0,0" keyTimes="0;0.5;1" {E} dur="{dur}s" repeatCount="indefinite"/>'] + inner + ['</g>']
+
+
+def frames(a, b, dur=0.6):
+    """Swap between two pixel layers (frame animation)."""
+    return ([f'<g><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="{dur}s" repeatCount="indefinite"/>'] + a + ['</g>']
+            + [f'<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" calcMode="discrete" dur="{dur}s" repeatCount="indefinite"/>'] + b + ['</g>'])
+
+
+def ghost_pet(x, y):
+    """Ghost floating gently above the commit squares."""
+    E = 'calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"'
+    g = [f'<g><animateTransform attributeName="transform" type="translate" values="0,0;-14,-6;0,0" keyTimes="0;0.5;1" {E} dur="4.8s" repeatCount="indefinite"/>',
+         f'<ellipse cx="{x+28}" cy="{y+70}" rx="20" ry="3.5" fill="#000" opacity="0.22"/>']
+    g += bob(sprite("ghost", x, y), dy=6, dur=2.4)
+    g.append('</g>')
+    return g
+
+
 def render(days, t):
     c = THEMES[t]
     first = dt.date.fromisoformat(days[0][0])
@@ -122,7 +227,8 @@ def render(days, t):
          f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)"/>',
          f'<text x="44" y="58" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="3" fill="{c["label"]}">COMMIT LOG · REAL GITHUB ACTIVITY</text>',
          f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["accent"]}">one square at a time.</tspan></text>',
-         f'<line x1="44" y1="128" x2="{W-44}" y2="128" stroke="{c["line"]}"/>']
+         f'<line x1="44" y1="128" x2="{W-120}" y2="128" stroke="{c["line"]}"/>']
+    o += ghost_pet(W - 110, 46)
     sx = 44
     for big, small in [(f"{total:,}", "CONTRIBUTIONS"), (str(active), "ACTIVE DAYS"),
                        (f"{best}", "LONGEST STREAK · DAYS"), (bd, f"BUSIEST DAY · {busiest[1]}")]:
