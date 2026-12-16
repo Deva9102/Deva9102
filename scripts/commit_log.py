@@ -122,8 +122,7 @@ def render(days, t):
          f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)"/>',
          f'<text x="44" y="58" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="3" fill="{c["label"]}">COMMIT LOG · REAL GITHUB ACTIVITY</text>',
          f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["accent"]}">one square at a time.</tspan></text>',
-         f'<line x1="44" y1="128" x2="{W-120}" y2="128" stroke="{c["line"]}"/>']
-    o += pet(c, W - 82, 72, 0.82, "watch")
+         f'<line x1="44" y1="128" x2="{W-44}" y2="128" stroke="{c["line"]}"/>']
     sx = 44
     for big, small in [(f"{total:,}", "CONTRIBUTIONS"), (str(active), "ACTIVE DAYS"),
                        (f"{best}", "LONGEST STREAK · DAYS"), (bd, f"BUSIEST DAY · {busiest[1]}")]:
