@@ -4,25 +4,6 @@
 <text x="44" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="3" fill="#0f8a62">EXPERIENCE</text>
 <text x="44" y="102" font-family="Georgia,'Times New Roman',serif" font-size="32" fill="#13202d">Where I’ve been <tspan font-style="italic" fill="#e8730c">building.</tspan></text>
 <line x1="44" y1="126" x2="956" y2="126" stroke="#d6e1ec"/>
-<g transform="translate(916,64) scale(0.82)">
-<defs><radialGradient id="pb" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8f63ff"/><stop offset="1" stop-color="#6a42e0"/></radialGradient></defs>
-<ellipse cx="0" cy="50" rx="34" ry="6" fill="#000" opacity="0.22"/>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="2.2s" repeatCount="indefinite"/>
-<path d="M4,-40 q6,-16 18,-14" stroke="#6a42e0" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="23" cy="-54" r="5" fill="#f08a24"/>
-<ellipse cx="-18" cy="44" rx="9" ry="5" fill="#6a42e0"/><ellipse cx="18" cy="44" rx="9" ry="5" fill="#6a42e0"/>
-<ellipse cx="0" cy="0" rx="42" ry="44" fill="url(#pb)"/>
-<ellipse cx="4" cy="20" rx="24" ry="18" fill="#e4d9ff" opacity="0.3"/>
-<ellipse cx="-14" cy="-12" rx="8" ry="9" fill="#fff"/>
-<circle cx="-14" cy="-8" r="4.6" fill="#1b2230"/><circle cx="-15.5" cy="-10" r="1.6" fill="#fff"/>
-<ellipse cx="10" cy="-12" rx="8" ry="9" fill="#fff"/>
-<circle cx="10" cy="-8" r="4.6" fill="#1b2230"/><circle cx="8.5" cy="-10" r="1.6" fill="#fff"/>
-<ellipse cx="-24" cy="4" rx="6.5" ry="3.8" fill="#ff8fb8" opacity="0.75"/><ellipse cx="22" cy="4" rx="6.5" ry="3.8" fill="#ff8fb8" opacity="0.75"/>
-<path d="M-6,10 q6,4 12,0" stroke="#1b2230" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-</g>
-<rect x="-40" y="14" width="80" height="44" rx="6" fill="#d6e1ec" stroke="#5b6b7c" stroke-width="1.5"/><text x="0" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#0f8a62">&lt;/&gt;</text><rect x="-50" y="56" width="100" height="7" rx="3.5" fill="#5b6b7c"/>
-<ellipse cx="-22" cy="10" rx="9" ry="6" fill="#8f63ff"><animate attributeName="cy" values="10;5;10" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.45s" begin="0.0s" repeatCount="indefinite"/></ellipse>
-<ellipse cx="22" cy="10" rx="9" ry="6" fill="#8f63ff"><animate attributeName="cy" values="10;5;10" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.45s" begin="0.22s" repeatCount="indefinite"/></ellipse>
-</g>
 <line x1="74" y1="178" x2="74" y2="417" stroke="#d6e1ec" stroke-width="2" stroke-dasharray="4 5"/>
 <circle cx="74" cy="178" r="12" fill="#e8730c" opacity="0.22"><animate attributeName="r" values="9;15;9" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="2.6s" repeatCount="indefinite"/></circle>
 <circle cx="74" cy="178" r="7" fill="#e8730c"/>
