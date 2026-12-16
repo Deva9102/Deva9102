@@ -1,18 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=deva9102&mode=light&v=2026-12-15" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=deva9102&mode=dark&v=2026-12-15" width="100%" alt="Devadarshini Pazhanivel Thenmozhi's code pet" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=deva9102&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=deva9102&mode=dark&v=2026-12-16" width="100%" alt="Devadarshini Pazhanivel Thenmozhi's code pet" />
 </picture>
 
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=deva9102&mode=light&v=2026-12-15" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=deva9102&mode=dark&v=2026-12-15" width="100%" alt="About Devadarshini Pazhanivel Thenmozhi: AI & ML Engineer | MS AI @ Northeastern University" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=deva9102&mode=light&v=2026-12-16" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=deva9102&mode=dark&v=2026-12-16" width="100%" alt="About Devadarshini Pazhanivel Thenmozhi: AI & ML Engineer | MS AI @ Northeastern University" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-light.svg?v=15" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-dark.svg?v=15" width="100%" alt="Highlights: 2nd place, Boston 311 AI System at Google Cambridge · IEEE co-author · Research Assistant at Gyori Lab · MS in AI, Northeastern" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-light.svg?v=16" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-dark.svg?v=16" width="100%" alt="Highlights: 2nd place, Boston 311 AI System at Google Cambridge · IEEE co-author · Research Assistant at Gyori Lab · MS in AI, Northeastern (graduated)" />
 </picture>
 
 <picture>
