@@ -11,33 +11,53 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-light.svg?v=8" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-dark.svg?v=8" width="100%" alt="Highlights: 2nd place, Boston 311 AI System at Google Cambridge · IEEE co-author · Research Assistant at Gyori Lab · MS in AI, Northeastern" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-light.svg?v=12" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/highlights-dark.svg?v=12" width="100%" alt="Highlights: 2nd place, Boston 311 AI System at Google Cambridge · IEEE co-author · Research Assistant at Gyori Lab · MS in AI, Northeastern" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/currently-light.svg?v=8" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/currently-dark.svg?v=8" width="100%" alt="Currently: building a PU-learning literature triage pipeline at Gyori Lab, exploring LLM evaluation and agent reliability, open to AI/ML Engineer roles" />
+  <source media="(prefers-color-scheme: light)" srcset="<a href="https://github.com/git-goods/gitanimals">
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to the Currently section"/>
+</a>
+
+https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/currently-light.svg?v=12" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/currently-dark.svg?v=12" width="100%" alt="Currently: building a PU-learning literature triage pipeline at Gyori Lab, exploring LLM evaluation and agent reliability, open to AI/ML Engineer roles" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/experience-light.svg?v=8" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/experience-dark.svg?v=8" width="100%" alt="Experience: Research Assistant, Gyori Lab (Jun 2026–present); AI Intern, ProjectPathAI (Jan–May 2026)" />
+  <source media="(prefers-color-scheme: light)" srcset="<a href="https://github.com/git-goods/gitanimals">
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to Experience"/>
+</a>
+
+https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/experience-light.svg?v=12" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/experience-dark.svg?v=12" width="100%" alt="Experience: Research Assistant, Gyori Lab (Jun 2026–present); AI Intern, ProjectPathAI (Jan–May 2026)" />
 </picture>
 
-<a href="https://github.com/Deva9102/us-grid-outage-analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-dark.svg?v=8" width="49%" alt="us-grid-outage-analytics: End-to-end pipeline turning ~100M federal outage readings into county &amp; utility reliability rankings." /></picture></a> <a href="https://github.com/OneTrickBreach/Policy-Lens-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-dark.svg?v=8" width="49%" alt="PolicyLens: Evidence-grounded LLM decision support for Medicare prior authorization, never auto-denying." /></picture></a>
-<a href="https://github.com/Deva9102/Multi-Agent-Metabolic-Interpretation-System"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/multi-agent-metabolic-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/multi-agent-metabolic-dark.svg?v=8" width="49%" alt="Multi-Agent-Metabolic: Router + specialist agents interpreting glucose monitor data, with an MCP server and LLM-as-judge guardrail." /></picture></a> <a href="https://github.com/sharonjennifer/boston-311-ai-system"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/boston-311-ai-system-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/boston-311-ai-system-dark.svg?v=8" width="49%" alt="boston-311-ai-system: Dashboard + chatbot over Boston 311 data with a QLoRA-tuned SQLCoder and priority scoring." /></picture></a>
-<a href="https://colab.research.google.com/drive/19TwRrhN5DkwhiiSiHfrVtIaWTjq_166a"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/nl2sql-rag-t5-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/nl2sql-rag-t5-dark.svg?v=8" width="49%" alt="NL2SQL-RAG-T5: Retrieval-augmented T5 translating natural language to SQL on the Spider benchmark." /></picture></a> <a href="https://github.com/Deva9102/candidate_recommendation_engine"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/candidate-recommendation-engine-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/candidate-recommendation-engine-dark.svg?v=8" width="49%" alt="candidate_recommendation_engine: Resume–JD ranking with transformer embeddings and a local 4-bit LLM explaining every match." /></picture></a>
-<a href="https://github.com/Deva9102/Fetal-Health-Prediction-and-Clustering"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-dark.svg?v=8" width="49%" alt="Fetal-Health-Prediction: Fetal health risk prediction and clinically interpretable patient clustering." /></picture></a> <a href="https://github.com/aatmaj28/Soccer-Highlight-Generation"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-light.svg?v=8" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-dark.svg?v=8" width="49%" alt="Soccer-Highlight-Generation: Deep learning system that finds and ranks key moments to build personalized highlight reels." /></picture></a>
+<a href="https://github.com/git-goods/gitanimals">
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to the projects"/>
+</a>
+
+<a href="https://github.com/Deva9102/us-grid-outage-analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-dark.svg?v=12" width="49%" alt="us-grid-outage-analytics: End-to-end pipeline turning ~100M federal outage readings into county &amp; utility reliability rankings." /></picture></a> <a href="https://github.com/OneTrickBreach/Policy-Lens-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-dark.svg?v=12" width="49%" alt="PolicyLens: Evidence-grounded LLM decision support for Medicare prior authorization, never auto-denying." /></picture></a>
+<a href="https://github.com/Deva9102/Multi-Agent-Metabolic-Interpretation-System"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/multi-agent-metabolic-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/multi-agent-metabolic-dark.svg?v=12" width="49%" alt="Multi-Agent-Metabolic: Router + specialist agents interpreting glucose monitor data, with an MCP server and LLM-as-judge guardrail." /></picture></a> <a href="https://github.com/sharonjennifer/boston-311-ai-system"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/boston-311-ai-system-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/boston-311-ai-system-dark.svg?v=12" width="49%" alt="boston-311-ai-system: Dashboard + chatbot over Boston 311 data with a QLoRA-tuned SQLCoder and priority scoring." /></picture></a>
+<a href="https://colab.research.google.com/drive/19TwRrhN5DkwhiiSiHfrVtIaWTjq_166a"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/nl2sql-rag-t5-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/nl2sql-rag-t5-dark.svg?v=12" width="49%" alt="NL2SQL-RAG-T5: Retrieval-augmented T5 translating natural language to SQL on the Spider benchmark." /></picture></a> <a href="https://github.com/Deva9102/candidate_recommendation_engine"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/candidate-recommendation-engine-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/candidate-recommendation-engine-dark.svg?v=12" width="49%" alt="candidate_recommendation_engine: Resume–JD ranking with transformer embeddings and a local 4-bit LLM explaining every match." /></picture></a>
+<a href="https://github.com/Deva9102/Fetal-Health-Prediction-and-Clustering"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-dark.svg?v=12" width="49%" alt="Fetal-Health-Prediction: Fetal health risk prediction and clinically interpretable patient clustering." /></picture></a> <a href="https://github.com/aatmaj28/Soccer-Highlight-Generation"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-light.svg?v=12" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-dark.svg?v=12" width="49%" alt="Soccer-Highlight-Generation: Deep learning system that finds and ranks key moments to build personalized highlight reels." /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=9" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=9" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
+  <source media="(prefers-color-scheme: light)" srcset="<a href="https://github.com/git-goods/gitanimals">
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to the tech stack"/>
+</a>
+
+https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=12" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=12" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=9" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=9" width="100%" alt="Commit log: a year of GitHub contributions with a pink snake moving through them" />
+  <source media="(prefers-color-scheme: light)" srcset="<a href="https://github.com/git-goods/gitanimals">
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to the commit log"/>
+</a>
+
+https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=12" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=12" width="100%" alt="Commit log: a year of GitHub contributions with a pink snake moving through them" />
 </picture>
 
 <a href="https://github.com/deva9102">GitHub</a> · <a href="https://www.linkedin.com/in/devadarshinipazhthen">LinkedIn</a> · <a href="https://devadarshinipazhanivelthenmozhi.netlify.app">Portfolio</a> · <a href="mailto:pazhanivelthenmozh.d@northeastern.edu">Email</a>
