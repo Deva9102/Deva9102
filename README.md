@@ -31,8 +31,8 @@
 <a href="https://github.com/Deva9102/Fetal-Health-Prediction-and-Clustering"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-light.svg?v=15" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-dark.svg?v=15" width="49%" alt="Fetal-Health-Prediction: Fetal health risk prediction and clinically interpretable patient clustering." /></picture></a> <a href="https://github.com/aatmaj28/Soccer-Highlight-Generation"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-light.svg?v=15" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-dark.svg?v=15" width="49%" alt="Soccer-Highlight-Generation: Deep learning system that finds and ranks key moments to build personalized highlight reels." /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=15" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=15" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-light.svg?v=17" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/what-it-eats-dark.svg?v=17" width="100%" alt="Tech stack: Python, SQL, PyTorch, LangChain, LangGraph, RAG, MCP, Hugging Face, BigQuery, Databricks, Docker, FastAPI" />
 </picture>
 
 <picture>
