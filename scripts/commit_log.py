@@ -221,9 +221,7 @@ def render(days, t):
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Commit log: {total} contributions">',
          f'<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{c["h1"]}"/>'
-         f'<stop offset="0.55" stop-color="{c["h2"]}"/><stop offset="1" stop-color="{c["h3"]}"/></linearGradient>'
-         f'<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/>'
-         f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
+         f'<stop offset="0.55" stop-color="{c["h2"]}"/><stop offset="1" stop-color="{c["h3"]}"/></linearGradient></defs>',
          f'<rect width="{W}" height="{H}" rx="30" fill="url(#bg)"/>',
          f'<text x="44" y="58" font-family="{MONO}" font-size="12.5" font-weight="700" letter-spacing="3" fill="{c["label"]}">COMMIT LOG · REAL GITHUB ACTIVITY</text>',
          f'<text x="44" y="104" font-family="{SERIF}" font-size="34" fill="{c["title"]}">A year of building, <tspan font-style="italic" fill="{c["accent"]}">one square at a time.</tspan></text>',
@@ -281,16 +279,20 @@ def render(days, t):
     path = "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in pts)
     step = 0.09                       # seconds per cell
     dur = (len(pts) - 1) * step
-    seg = 11
+    seg = 8                           # shorter body = less to animate
+    def mover(shape, k):
+        return (shape + f'<animateMotion dur="{dur:.2f}s" repeatCount="indefinite" calcMode="linear" '
+                f'begin="-{(seg-k)*step*0.62+5:.2f}s" path="{path}"/></rect>')
+    # soft halo around the head (a translucent shape, no blur filter, so it stays smooth)
+    o.append(mover(f'<rect x="-12" y="-12" width="24" height="24" rx="10" fill="{c["glow"]}" opacity="0.22">', 0))
     for k in range(seg - 1, -1, -1):
-        size = 15 if k == 0 else 14 - k * 0.45
+        size = 15 if k == 0 else 14 - k * 0.55
         fill = c["head"] if k == 0 else c["snake"]
-        op = 1 - k * 0.045
-        o.append(f'<rect x="{-size/2:.1f}" y="{-size/2:.1f}" width="{size:.1f}" height="{size:.1f}" rx="{size/2.4:.1f}" '
-                 f'fill="{fill}" opacity="{op:.2f}" filter="url(#glow)">'
-                 f'<animateMotion dur="{dur:.2f}s" repeatCount="indefinite" calcMode="linear" begin="-{(seg-k)*step*0.62+5:.2f}s" path="{path}"/></rect>')
+        op = 1 - k * 0.06
+        o.append(mover(f'<rect x="{-size/2:.1f}" y="{-size/2:.1f}" width="{size:.1f}" height="{size:.1f}" rx="{size/2.4:.1f}" '
+                       f'fill="{fill}" opacity="{op:.2f}">', k))
     o.append(f'<text x="44" y="{H-30}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="{c["sub"]}">'
-             f'LAST 12 MONTHS · REDRAWN DAILY · {dt.date.today():%b %-d, %Y}</text>')
+             f'LAST 12 MONTHS · REDRAWN EVERY 12 HOURS · {dt.date.today():%b %-d, %Y}</text>')
     o.append('</svg>')
     return "\n".join(o)
 
