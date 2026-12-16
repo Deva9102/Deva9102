@@ -36,8 +36,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=15" />
-  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=15" width="100%" alt="Commit log: a year of GitHub contributions with a purple snake moving through them" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-light.svg?v=19" />
+  <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=19" width="100%" alt="Commit log: a year of GitHub contributions with a purple snake moving through them" />
 </picture>
 
 <a href="https://github.com/deva9102">GitHub</a> · <a href="https://www.linkedin.com/in/devadarshinipazhthen">LinkedIn</a> · <a href="https://devadarshinipazhanivelthenmozhi.netlify.app">Portfolio</a> · <a href="mailto:pazhanivelthenmozh.d@northeastern.edu">Email</a>
