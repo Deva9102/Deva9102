@@ -16,7 +16,7 @@
 </picture>
 
 <a href="https://github.com/git-goods/gitanimals">
-  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=RUDOLPH_ID" width="1000" height="120" alt="Rudolph walking to the Currently section"/>
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=920839248744497455" width="1000" height="120" alt="Rabbit in a swim tube waving hi before the Currently section"/>
 </a>
 
 <picture>
@@ -25,7 +25,7 @@
 </picture>
 
 <a href="https://github.com/git-goods/gitanimals">
-  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=HAMSTER_ID" width="1000" height="120" alt="Hamster walking to Experience"/>
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=920839248744497457" width="1000" height="120" alt="Hamster heading to work in Experience"/>
 </a>
 
 <picture>
@@ -34,7 +34,7 @@
 </picture>
 
 <a href="https://github.com/git-goods/gitanimals">
-  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false" width="1000" height="120" alt="My GitAnimals pet walking to the projects"/>
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=920839248744497454" width="1000" height="120" alt="Little chick walking to the projects"/>
 </a>
 
 <a href="https://github.com/Deva9102/us-grid-outage-analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-light.svg?v=13" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/us-grid-outage-analytics-dark.svg?v=13" width="49%" alt="us-grid-outage-analytics: End-to-end pipeline turning ~100M federal outage readings into county &amp; utility reliability rankings." /></picture></a> <a href="https://github.com/OneTrickBreach/Policy-Lens-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-light.svg?v=13" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/policylens-dark.svg?v=13" width="49%" alt="PolicyLens: Evidence-grounded LLM decision support for Medicare prior authorization, never auto-denying." /></picture></a>
@@ -43,7 +43,7 @@
 <a href="https://github.com/Deva9102/Fetal-Health-Prediction-and-Clustering"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-light.svg?v=13" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/fetal-health-prediction-dark.svg?v=13" width="49%" alt="Fetal-Health-Prediction: Fetal health risk prediction and clinically interpretable patient clustering." /></picture></a> <a href="https://github.com/aatmaj28/Soccer-Highlight-Generation"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-light.svg?v=13" /><img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/soccer-highlight-generation-dark.svg?v=13" width="49%" alt="Soccer-Highlight-Generation: Deep learning system that finds and ranks key moments to build personalized highlight reels." /></picture></a>
 
 <a href="https://github.com/git-goods/gitanimals">
-  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=GOBLIN_ID" width="1000" height="120" alt="Goblin with a bag walking to the tech stack"/>
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=920839248744497453" width="1000" height="120" alt="Capybara with a carrot walking to the tech stack"/>
 </a>
 
 <picture>
@@ -52,7 +52,7 @@
 </picture>
 
 <a href="https://github.com/git-goods/gitanimals">
-  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=SCREAM_ID" width="1000" height="120" alt="Scream walking to the commit log"/>
+  <img src="https://render.gitanimals.org/lines/Deva9102?contribution-view=false&pet-id=920839248748705293" width="1000" height="120" alt="Ghost floating to the commit log"/>
 </a>
 
 <picture>
