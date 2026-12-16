@@ -40,8 +40,6 @@
   <img src="https://raw.githubusercontent.com/Deva9102/Deva9102/main/cards/commit-log-dark.svg?v=15" width="100%" alt="Commit log: a year of GitHub contributions with a purple snake moving through them" />
 </picture>
 
-<img src="https://komarev.com/ghpvc/?username=Deva9102&label=PROFILE+VIEWS&color=2b7a74&style=for-the-badge&abbreviated=true" alt="Profile views" />
-
 <a href="https://github.com/deva9102">GitHub</a> · <a href="https://www.linkedin.com/in/devadarshinipazhthen">LinkedIn</a> · <a href="https://devadarshinipazhanivelthenmozhi.netlify.app">Portfolio</a> · <a href="mailto:pazhanivelthenmozh.d@northeastern.edu">Email</a>
 
 <sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
